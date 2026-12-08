@@ -8,7 +8,7 @@ namespace ClassLibrary.Repositories
     public class EventRepo : IEventRepo
     {
         public List<Event> Events = new();
-        public void Add(Event clubEvent)
+        internal void Add(Event clubEvent)
         {
             if (Events.Contains(clubEvent))
             {
@@ -22,17 +22,24 @@ namespace ClassLibrary.Repositories
 
         public void Delete(int id)
         {
-            throw new NotImplementedException();
+            if (Events.Cointains(id))
+            {
+                Events.Remove(id)
+            }
+            else
+            {
+                throw new InvalidOperationException("Begivenheden findes ikke")
+            }
         }
 
         public List<Event> GetAll()
         {
-            throw new NotImplementedException();
+            
         }
 
         public Event GetById(int id)
         {
-            throw new NotImplementedException();
+            if(Events)
         }
 
         public void Update(Event clubEvent)
