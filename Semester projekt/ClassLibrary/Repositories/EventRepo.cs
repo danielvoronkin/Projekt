@@ -32,14 +32,21 @@ namespace ClassLibrary.Repositories
             }
         }
 
-        public List<Event> GetAll()
+        public void GetAll()
         {
-            
+            foreach(Event events in Events)
+            {
+                Console.WriteLine(events);
+            }
         }
 
         public Event GetById(int id)
         {
-            if(Events)
+            if (Events.Contains(id))
+            {
+                return id
+            }
+            else 
         }
 
         public void Update(Event clubEvent)

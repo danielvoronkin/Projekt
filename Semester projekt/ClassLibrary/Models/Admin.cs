@@ -11,7 +11,7 @@ namespace ClassLibrary.Models
         public string Email { get; set; }
         public string Phone { get; set; }
 
-        public Admin(int id, string name, string email, string phone) : base(id,name,email,phone)
+        public Admin(int id, string name, string email, string phone):base (id,name,email,phone)
         {
             Id = id;
             Name = name;
@@ -19,4 +19,4 @@ namespace ClassLibrary.Models
             Phone = phone;
         }
     }
-}
+} 
