@@ -10,13 +10,15 @@ namespace ClassLibrary.Models
         public string Name { get; set; }
         public string Email { get; set; }
         public string Phone { get; set; }
+        public bool IsAdmin { get; private set; }
 
-        internal Member(int id, string name, string email, string phone)
+        public Member(int id, string name, string email, string phone,bool isAdmin)
         {
             Id = id;
             Name = name;
             Email = email;
             Phone = phone;
+            IsAdmin=isAdmin
         }
     }
 }

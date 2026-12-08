@@ -22,7 +22,7 @@ namespace ClassLibrary.Models
             StartTime = startTime;
             EndTime = endTime;
             Destination = destination;
-            IsReturned = isReturned;
+            IsReturned = false;
         }
     }
 }

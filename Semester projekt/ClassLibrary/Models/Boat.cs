@@ -11,7 +11,7 @@
         public double Heighth { get; set; }
         public double Width { get; set; }
         public int YearBuilt { get; set; }
-        public List<MaintenanceLogs> MaintenanceLogs { get; set; }
+        private List<MaintenanceLogs> _maintenanceLogs;
         public bool HasOpenIssues { get; set; }
 
         public Boat(int id, string name, BoatType boatType, string model, string engine, double length, double heighth, double width, int yearBuilt, List<MaintenanceLogs> maintenanceLogs, bool hasOpenIssues)
@@ -25,7 +25,7 @@
             Heighth = heighth;
             Width = width;
             YearBuilt = yearBuilt;
-            MaintenanceLogs = maintenanceLogs;
+            _maintenanceLogs = maintenanceLogs;
             HasOpenIssues = hasOpenIssues;
         }
 
