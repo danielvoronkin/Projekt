@@ -6,19 +6,20 @@ namespace ClassLibrary.Models
 {
     public class Member
     {
-        public int Id { get; set; }
+        private static int _nextId= 1;
+        public int Id { get; private set; }
         public string Name { get; set; }
         public string Email { get; set; }
         public string Phone { get; set; }
         public bool IsAdmin { get; private set; }
 
-        public Member(int id, string name, string email, string phone,bool isAdmin)
+        public Member( string name, string email, string phone,bool isAdmin)
         {
-            Id = id;
+            Id = _nextId++;
             Name = name;
             Email = email;
             Phone = phone;
-            IsAdmin=isAdmin
+            IsAdmin = isAdmin;
         }
     }
 }

@@ -6,7 +6,8 @@ namespace ClassLibrary.Models
 {
     public class Booking
     {
-        public int Id { get; set; }
+        private static int _nextId = 1;
+        public int Id { get;private set; }
         public Member Member { get; set; }
         public Boat Boat { get; set; }
         public DateTime StartTime { get; set; }
@@ -14,9 +15,9 @@ namespace ClassLibrary.Models
         public string Destination { get; set; }
         public bool IsReturned { get; set; }
 
-        public Booking(int id, Member member, Boat boat, DateTime startTime, DateTime endTime, string destination, bool isReturned)
+        public Booking(Member member, Boat boat, DateTime startTime, DateTime endTime, string destination, bool isReturned)
         {
-            Id = id;
+            Id = _nextId++;
             Member = member;
             Boat = boat;
             StartTime = startTime;

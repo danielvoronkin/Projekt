@@ -9,7 +9,7 @@ namespace ClassLibrary.Repositories
     {
         void Add(Event clubEvent);
         Event GetById(int id);
-        void GetAll();
+        List<Event> GetAll();
         void Update(Event clubEvent);
         void Delete(int id);
     }

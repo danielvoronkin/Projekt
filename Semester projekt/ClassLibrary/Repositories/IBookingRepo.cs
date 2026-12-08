@@ -8,7 +8,7 @@ namespace ClassLibrary.Repositories
     public interface IBookingRepo
     {
         void Add(Booking booking);
-        Event GetById(int id);
+        Booking GetById(int id);
         List<Booking> GetAll();
         void Update(Booking booking);
         void Delete(int id);

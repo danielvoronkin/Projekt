@@ -2,7 +2,8 @@
 {
     public class Boat
     {
-        public int Id { get; set; }
+        private static int _nextId = 1;
+        public int Id { get; private set; }
         public string Name { get; set; }
         public BoatType TypeOfBoat{ get; set; }
         public string Model { get; set; }
@@ -14,9 +15,9 @@
         private List<MaintenanceLogs> _maintenanceLogs;
         public bool HasOpenIssues { get; set; }
 
-        public Boat(int id, string name, BoatType boatType, string model, string engine, double length, double heighth, double width, int yearBuilt, List<MaintenanceLogs> maintenanceLogs, bool hasOpenIssues)
+        public Boat(string name, BoatType boatType, string model, string engine, double length, double heighth, double width, int yearBuilt, List<MaintenanceLogs> maintenanceLogs, bool hasOpenIssues)
         {
-            Id = id;
+            Id = _nextId++;
             Name = name;
             TypeOfBoat = boatType;
             Model = model;
