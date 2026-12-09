@@ -25,5 +25,17 @@ namespace ClassLibrary.Models
             Destination = destination;
             IsReturned = false;
         }
+
+        // User story 3: er båden ikke kommet tilbage til tiden?
+        public bool IsOverdue(DateTime currentTime)
+        {
+            return !IsReturned && currentTime > EndTime;
+        }
+
+        // User story 3: viser, hvem der bruger båden, og i hvilket tidsrum
+        public override string ToString()
+        {
+            return $"{Member.Name} har {Boat.Name} fra {StartTime:dd-MM HH:mm} til {EndTime:dd-MM HH:mm} ({Destination})";
+        }
     }
 }

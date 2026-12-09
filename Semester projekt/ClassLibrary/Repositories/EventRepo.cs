@@ -54,7 +54,7 @@ namespace ClassLibrary.Repositories
         {
             Event oldEvent = GetById(clubEvent.Id);
 
-            if (oldEvent != null);
+            if (oldEvent != null)
             {
                 Events.Remove(oldEvent);
                 Events.Add(clubEvent);

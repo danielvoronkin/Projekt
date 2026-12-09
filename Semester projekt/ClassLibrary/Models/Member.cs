@@ -15,11 +15,31 @@ namespace ClassLibrary.Models
 
         public Member( string name, string email, string phone,bool isAdmin)
         {
+            // User story 1 og 11: et medlem skal have navn, e-mail og telefonnummer
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                throw new ArgumentException("Navn mangler.");
+            }
+            if (string.IsNullOrWhiteSpace(email))
+            {
+                throw new ArgumentException("E-mail mangler.");
+            }
+            if (string.IsNullOrWhiteSpace(phone))
+            {
+                throw new ArgumentException("Telefonnummer mangler.");
+            }
+
             Id = _nextId++;
             Name = name;
             Email = email;
             Phone = phone;
             IsAdmin = isAdmin;
+        }
+
+        // User story 2: bruges, når medlemslisten skal vises
+        public override string ToString()
+        {
+            return $"{Id}: {Name}, {Email}, tlf. {Phone}";
         }
     }
 }

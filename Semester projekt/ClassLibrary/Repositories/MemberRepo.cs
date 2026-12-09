@@ -12,6 +12,13 @@ namespace ClassLibrary.Repositories
 
         public void Add(Member member)
         {
+            foreach (Member m in _members.Values)
+            {
+                if (m.Id == member.Id || m.Email == member.Email)
+                {
+                    throw new ArgumentException("Medlemmet findes allerede.");
+                }
+            }
             _members.Add(member.Id, member);
         }
 

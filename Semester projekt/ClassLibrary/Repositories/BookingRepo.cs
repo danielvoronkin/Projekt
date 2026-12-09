@@ -47,7 +47,7 @@ namespace ClassLibrary.Repositories
         {
             Booking oldBooking = GetById(booking.Id);
 
-            if (oldBooking != null) ;
+            if (oldBooking != null)
             {
                 Bookings.Remove(oldBooking);
                 Bookings.Add(booking);
