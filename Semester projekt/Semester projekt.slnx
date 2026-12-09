@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="ClassLibrary/ClassLibrary.csproj" />
   <Project Path="Semester projekt/Semester projekt.csproj" />
+  <Project Path="TestSejlKlub/TestSejlKlub.csproj" Id="2cbb82a3-5969-42c2-aa5b-3b5db13e5ade" />
 </Solution>

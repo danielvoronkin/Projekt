@@ -12,5 +12,6 @@ namespace ClassLibrary.Repositories
         List<Member> GetAll();
         void Update(Member member);
         void Delete(int id);
+        void CheckNameAndId(string name, int id);
     }
 }

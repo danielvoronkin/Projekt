@@ -10,13 +10,6 @@ namespace ClassLibrary.Repositories
     {
         private Dictionary<int,Member> _members = new Dictionary<int,Member>();
 
-        public Member CreateMember(Member member,int id, string name, string phone, string email)
-        {
-            if (member.IsAdmin == true)
-            {
-
-            }
-        }
         public void Add(Member member)
         {
             _members.Add(member.Id, member);
@@ -46,6 +39,19 @@ namespace ClassLibrary.Repositories
             if (_members.ContainsKey(member.Id))
             {
                 _members[member.Id] = member;
+            }
+        }
+
+        public void CheckNameAndId(string name, int id)
+        {
+            Member member = GetById(id);
+            if(member == null)
+            {
+                throw new ArgumentException($"Der findes intet medlem med id {id}");
+            }
+            if (member.Name.ToLower() != name.ToLower())
+            {
+                throw new ArgumentException($"Navnet passer ikke til id:{id}");
             }
         }
     }
