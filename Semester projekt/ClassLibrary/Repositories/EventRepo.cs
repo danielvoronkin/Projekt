@@ -7,7 +7,7 @@ namespace ClassLibrary.Repositories
 {
     public class EventRepo : IEventRepo
     {
-        public List<Event> Events = new();
+        private List<Event> Events = new();
         public void Add(Event clubEvent)
         {
             if (Events.Contains(clubEvent))

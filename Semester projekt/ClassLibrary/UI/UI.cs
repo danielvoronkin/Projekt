@@ -13,15 +13,17 @@ namespace ClassLibrary.UI
         private IMemberRepo _memberRepo;
         public void RunUI()
         {
-            Console.WriteLine("Velkommen til Hillerød sejlklub");
-            Console.WriteLine("Indstast venligst dit navn og id for at logge ind:");
-            Console.WriteLine("_______________________________________________________________________");
-            Console.WriteLine("Navn: ");
-            string navn = Console.ReadLine();
+
+                Console.WriteLine("Velkommen til Hillerød sejlklub");
+                Console.WriteLine("Indstast venligst dit navn og id for at logge ind:");
+                Console.WriteLine("_______________________________________________________________________");
+                Console.WriteLine("Navn: ");
+                string navn = Console.ReadLine();
+
+                Console.WriteLine("Id: ");
+                int id = int.Parse(Console.ReadLine());
+                _memberRepo.CheckNameAndId(navn, id);
             
-            Console.WriteLine("Id: ");
-            int id = int.Parse(Console.ReadLine());
-            _memberRepo.CheckNameAndId(navn, id);
 
         }
         
